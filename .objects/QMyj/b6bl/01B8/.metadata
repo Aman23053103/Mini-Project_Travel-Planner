@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge New tab",
+  "Type": "Screen",
+  "Id": "01B8uTtK_0222zuR70Hb_A",
+  "Reference": "7tVqDp8hhUyDH-f4xjL36w/01B8uTtK_0222zuR70Hb_A",
+  "ParentRef": "7tVqDp8hhUyDH-f4xjL36w/b6blpiINwEyEte6-X_AxTg",
+  "Created": "2025-08-10T09:09:54.1553629Z",
+  "Updated": "2025-08-10T09:09:54.1553629Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
